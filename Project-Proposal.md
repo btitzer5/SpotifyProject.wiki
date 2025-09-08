@@ -1,5 +1,3 @@
-# Project Proposal
-
 ## Overview 
 
 Our team plans to build a web application with an AI-powered chatbot that will provide users with statistics for any musician they want using Spotify’s API. The statistics can include the artist’s monthly listeners, their most popular songs in order of plays, the albums they’ve released with the number of plays, the artist’s ranking on the platform, and plenty of other information that would be useful to the users. The application will be accessible to both casual music listeners and avid music listeners. It could even be used for research purposes. We want to provide users with the information necessary to learn more about their favorite artists. 
